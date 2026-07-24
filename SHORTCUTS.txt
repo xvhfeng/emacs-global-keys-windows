@@ -1,0 +1,72 @@
+Emacs Global Keys for Windows
+=============================
+
+紧急暂停 / 恢复：Ctrl+Alt+F12
+
+全局与输入法
+------------
+Command/Win+C          复制
+Command/Win+V          粘贴
+Command/Win+N          新建文件 / 窗口
+Command/Win+O          打开
+Command/Win+S          保存
+Command/Win+Shift+S    另存为
+Command/Win+P          打印
+Command/Win+F          查找
+Command/Win+A          全选
+Command/Win+X          剪切
+Command/Win+Z          撤销
+Command/Win+Shift+Z    重做
+Command/Win+T          新标签页
+Command/Win+W          关闭标签页 / 文档
+Command/Win+Q          退出当前应用
+Command/Win+R          刷新 / 重新载入
+Command/Win+L          定位地址栏
+Command/Win+4          局部选取截图
+Command/Win+5          开始 / 停止录制当前应用窗口
+Command/Win+Space      打开 PowerToys Command Palette
+Ctrl+Space             切换输入法
+单独按 Command/Win     已屏蔽，不执行任何操作
+
+移动
+----
+Ctrl+A / Ctrl+E       行首 / 行尾
+Ctrl+B / Ctrl+F       左 / 右
+Ctrl+P / Ctrl+N       上 / 下
+Alt+B / Alt+F         上一个词 / 下一个词
+Ctrl+V / Alt+V        下一页 / 上一页
+
+选择与编辑
+----------
+Ctrl+D / Ctrl+H       删除后一个 / 前一个字符
+Ctrl+K                剪切到行尾
+Ctrl+W                剪切选区
+Alt+W                 复制选区
+Alt+D / Alt+Backspace 剪切后一个 / 前一个词
+Ctrl+Y                粘贴（Emacs yank）
+Ctrl+/                撤销
+Ctrl+G                取消并清除 Mark
+Ctrl+J                换行
+Ctrl+O                插入空行（近似）
+
+搜索
+----
+Ctrl+S                打开应用内查找
+Ctrl+R                上一个查找结果（近似）
+
+C-x 前缀
+----------
+Ctrl+X Ctrl+S         保存
+Ctrl+X Ctrl+F         打开文件
+Ctrl+X Ctrl+W         另存为
+Ctrl+X Ctrl+C         关闭应用
+Ctrl+X H              全选
+Ctrl+X U              撤销
+Ctrl+X K              关闭当前文档或标签页
+
+说明
+----
+1. 发生按键冲突时，以以上 Emacs 含义为准。因此 Ctrl+V 不再粘贴，Ctrl+X 不再直接剪切；请用 Command/Win+V 或 Ctrl+Y 粘贴。
+2. Windows Terminal、PowerShell、cmd 和 Emacs 本体不套用这层映射，它们保留自己的原生 Emacs/readline 行为。
+3. Ctrl+Alt+Delete、Win+L 等 Windows 安全或系统级按键无法被普通应用覆盖。
+4. 某些以管理员身份运行的应用可能不会接收普通权限脚本发出的快捷键。
