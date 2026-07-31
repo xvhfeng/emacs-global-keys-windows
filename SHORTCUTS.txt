@@ -13,6 +13,7 @@ Command/Win+S          保存
 Command/Win+Shift+S    另存为
 Command/Win+P          打印
 Command/Win+F          查找
+Command/Win+/          切换代码行注释
 Command/Win+A          全选
 Command/Win+X          剪切
 Command/Win+Z          撤销
