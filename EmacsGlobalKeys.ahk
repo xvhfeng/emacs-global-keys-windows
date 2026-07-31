@@ -215,6 +215,7 @@ k::PrefixSend("^w")         ; C-x k: close document/tab
 #+s::Send("^+s")             ; save as
 #p::Send("^p")               ; print
 #f::Send("^f")               ; find
+#/::Send("^/")               ; toggle line comment in code editors
 #a::Send("^a")               ; select all
 #x::Send("^x")               ; cut
 #z::Send("^z")               ; undo
