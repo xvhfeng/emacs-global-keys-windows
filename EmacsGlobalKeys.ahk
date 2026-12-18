@@ -15,7 +15,7 @@ if A_Args.Length && A_Args[1] = "--quit"
     ExitApp
 
 A_IconTip := "Emacs Global Keys"
-A_TrayMenu.Delete()
+; A_TrayMenu.Delete()
 A_TrayMenu.Add("暂停 / 恢复  (Ctrl+Alt+F12)", ToggleLayer)
 A_TrayMenu.Add("快捷键说明", ShowHelp)
 A_TrayMenu.Add()
@@ -228,6 +228,20 @@ k::PrefixSend("^w")         ; C-x k: close document/tab
 #4::Send("#+s")              ; region screenshot (Win+Shift+S)
 #5::Send("#!r")              ; start/stop recording (Win+Alt+R)
 ; 按 Win + Esc 呼出开始菜单（也可以改成 #m、#` 等你顺手的键）
-#Esc::Send("^{Esc}")
+; $#Esc::Send("{LWin down}{RWin up}^{Esc}")
+#Esc up::SendInput("{Blind}{LWin up}{RWin up}^{Esc}")
+
+;这是松开esc和lwin后 弹出开始菜单
+; #Esc:: {
+;    KeyWait("LWin")   ; 等待物理 Win 键松开（如果按住不放则可去掉这行改用下面的 Send）
+;   Send("{LWin up}{RWin up}^{Esc}")
+; }
+
+
+
+;把thinkpad的右手边的prtsc改为Rwin
+; 仅在 AutoHotkey v2 中适用（推荐）
+PrintScreen::Send("{RWin}")
+
 #Space::OpenCommandPalette()
 ^Space::SwitchInputMethod()
