@@ -227,5 +227,7 @@ k::PrefixSend("^w")         ; C-x k: close document/tab
 #l::Send("^l")               ; address/location bar
 #4::Send("#+s")              ; region screenshot (Win+Shift+S)
 #5::Send("#!r")              ; start/stop recording (Win+Alt+R)
+; 按 Win + Esc 呼出开始菜单（也可以改成 #m、#` 等你顺手的键）
+#Esc::Send("^{Esc}")
 #Space::OpenCommandPalette()
 ^Space::SwitchInputMethod()
